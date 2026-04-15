@@ -1,0 +1,77 @@
+/* Remove espaçamentos padrão do navegador */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif; /* Fonte do site */
+  background: linear-gradient(135deg, #111111, #2b2b2b); /* Fundo escuro com degradê */
+  color: white; /* Cor padrão do texto */
+}
+
+/* Centraliza o conteúdo na tela */
+.container {
+  max-width: 900px; /* Largura máxima do conteúdo */
+  margin: 30px auto; /* Centraliza horizontalmente */
+  padding: 20px; /* Espaço interno */
+}
+
+/* Parte de cima do site */
+.topo {
+  text-align: center; /* Centraliza os textos */
+  background-color: rgba(255, 255, 255, 0.08); /* Fundo transparente */
+  padding: 30px 20px; /* Espaço interno */
+  border-radius: 18px; /* Bordas arredondadas */
+  margin-bottom: 25px; /* Espaço abaixo */
+}
+
+/* Título principal */
+.topo h1 {
+  margin: 0;
+  font-size: 42px; /* Tamanho grande */
+}
+
+/* Texto abaixo do título */
+.subtitulo {
+  font-size: 18px;
+  color: #dddddd;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+/* Botão do WhatsApp */
+.botao-whatsapp {
+  display: inline-block; /* Faz o link parecer botão */
+  background-color: #25d366; /* Verde do WhatsApp */
+  color: white; /* Texto branco */
+  text-decoration: none; /* Remove sublinhado */
+  padding: 14px 24px; /* Espaço interno */
+  border-radius: 30px; /* Botão arredondado */
+  font-weight: bold;
+  transition: 0.3s; /* Suaviza o efeito */
+}
+
+/* Efeito ao passar o mouse */
+.botao-whatsapp:hover {
+  transform: scale(1.05); /* Aumenta levemente */
+  background-color: #1fb458; /* Verde mais escuro */
+}
+
+/* Cards com informações */
+.card {
+  background-color: rgba(255, 255, 255, 0.1); /* Fundo semitransparente */
+  padding: 20px; /* Espaço interno */
+  border-radius: 16px; /* Bordas arredondadas */
+  margin-bottom: 18px; /* Espaço entre os cards */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); /* Sombra */
+}
+
+/* Título dos cards */
+.card h2 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+/* Texto dos cards */
+.card p {
+  color: #e6e6e6;
+  line-height: 1.6; /* Melhora leitura */
+}
